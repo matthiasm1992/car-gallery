@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Car Gallery</title>
+  </head>
+  <body class="flex flex-col h-screen bg-gray-100">
+    <header
+      class="bg-blue-900 p-4 border-b-2 border-yellow-400 flex justify-center md:justify-between items-center"
+    >
+      <div
+        class="flex items-center justify-center rounded-md shadow-md bg-white px-4 py-1"
+      >
+        <img class="w-10 h-10" src="assets/car.png" alt="" />
+        <h1 class="text-xl font-bold ml-4">Matt's Car Gallery</h1>
+      </div>
+    </header>
+
+    <main class="flex md:h-full">
+      <div class="w-full h-full">
+        <div class="bg-gray-200 p-4 flex items-center justify-center w-full">
+          <form class="md:w-1/4 mx-auto p-2 gap-2" id="img-form">
+            <div class="flex gap-2">
+              <input
+                class="w-full border-1 border-gray-200 px-4 py-1 focus:outline-none rounded-sm bg-white shadow-sm focus:bg-gray-50"
+                type="text"
+                id="imgUrlInput"
+                placeholder="Enter Image URL..."
+                autocomplete="off"
+              />
+              <input
+                class="w-full border-1 border-gray-200 px-4 py-1 focus:outline-none rounded-sm bg-white shadow-sm focus:bg-gray-50"
+                type="text"
+                id="carInfoInput"
+                placeholder="Enter car make/model..."
+                autocomplete="off"
+              />
+            </div>
+            <button
+              class="bg-blue-900 w-full mt-2 p-2 rounded-sm shadow-sm text-white hover:bg-blue-800 cursor-pointer transition duration-200 ease-in font-medium"
+              type="submit"
+            >
+              Add Image
+            </button>
+          </form>
+        </div>
+        <div
+          class="flex flex-col md:grid md:grid-cols-4 gap-1 md:gap-2 p-2 md:p-4"
+          id="img-container"
+        ></div>
+        <div
+          class="p-4 md:w-1/2 w-md mx-auto bg-red-200 shadow-xl rounded-lg flex flex-col items-center justify-center"
+          id="no-image-message"
+        >
+          <h1 class="text-xl font-extrabold">No Images to Display</h1>
+          <span>Add a car above to display here!</span>
+        </div>
+      </div>
+    </main>
+
+    <footer
+      class="bg-blue-900 border-t-2 border-yellow-400 p-4 text-white mt-auto"
+    >
+      <p class="text-center">
+        Coded by:
+        <a
+          class="font-medium"
+          href="https://github.com/matthiasm1992"
+          target="_blank"
+          ><i class="fab fa-github"></i> Matthew Marshall</a
+        >
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
